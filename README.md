@@ -1,8 +1,8 @@
 # Ember Clash — a two-player fighting game
 
 [![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/leaderboard.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard)
-[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/entries.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/ichwann12/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard)
+[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/ichwann12/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 
 **Ember Clash** is an original two-player fighting game that plays offline in a
 desktop browser from its own static files. Ember, flame of the old forge, faces Tide,
